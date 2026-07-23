@@ -9,6 +9,7 @@
     "check-types": "turbo run check-types"
   },
   "devDependencies": {
+    "@types/helmet": "^4.0.0",
     "prettier": "^3.7.4",
     "turbo": "^2.10.6",
     "typescript": "5.9.2"
@@ -25,5 +26,9 @@
   "workspaces": [
     "apps/*",
     "packages/*"
-  ]
+  ],
+  "dependencies": {
+    "express": "^5.2.1",
+    "helmet": "^8.3.0"
+  }
 }
